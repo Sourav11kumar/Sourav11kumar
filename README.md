@@ -66,10 +66,12 @@ A growing collection of data structure and algorithm solutions written in Java.
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Sourav11kumar&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sourav11kumar&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=Sourav11kumar&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Sourav11kumar&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 
 </div>
+
 
 
 ## 🎯 Career Interests
